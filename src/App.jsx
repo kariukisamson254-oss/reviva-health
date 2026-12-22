@@ -1,8 +1,8 @@
 import { useState } from "react";
 import { BrowserRouter, Link, Route, Routes, useLocation } from "react-router-dom";
 import {
-  Activity, ArrowRight, ArrowUpRight, CalendarDays, CheckCircle2,
-  ChevronRight, Clock3, HeartPulse, Home, Hospital, MapPin, Menu,
+  Activity, ArrowRight, ArrowUpRight, CheckCircle2,
+ChevronRight, HeartPulse, Home, Hospital, MapPin, Menu,
   Phone, ShieldCheck, Stethoscope, Users, X
 } from "lucide-react";
 import Booking from "./pages/Booking";
