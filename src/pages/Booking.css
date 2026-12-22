@@ -1,0 +1,412 @@
+/* =========================================
+   REVIVA HEALTH - BOOKING PAGE
+========================================= */
+
+.booking-page {
+  min-height: 100vh;
+  background: #f4f8fb;
+  color: #172b4d;
+  font-family: inherit;
+}
+
+
+/* =========================================
+   HEADER
+========================================= */
+
+.booking-header {
+  background: #102b46;
+  color: white;
+  padding: 35px 20px;
+  text-align: center;
+}
+
+.booking-header h1 {
+  font-size: 30px;
+  font-weight: 800;
+  letter-spacing: 2px;
+  margin: 10px 0 5px;
+}
+
+.booking-header p {
+  color: #b9d9e2;
+  font-size: 14px;
+  letter-spacing: 0.5px;
+}
+
+.booking-back {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  color: #ffffff;
+  text-decoration: none;
+  font-size: 14px;
+  transition: 0.3s ease;
+}
+
+.booking-back:hover {
+  color: #31c5b2;
+}
+
+
+/* =========================================
+   MAIN CONTAINER
+========================================= */
+
+.booking-container {
+  max-width: 850px;
+  margin: 55px auto;
+  padding: 0 22px 60px;
+}
+
+
+/* =========================================
+   PAGE HEADING
+========================================= */
+
+.booking-heading {
+  text-align: center;
+  margin-bottom: 35px;
+}
+
+.booking-heading span {
+  color: #16a99a;
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 2px;
+}
+
+.booking-heading h2 {
+  font-size: 36px;
+  color: #102b46;
+  margin: 12px 0;
+}
+
+.booking-heading p {
+  color: #64748b;
+  font-size: 15px;
+  line-height: 1.7;
+}
+
+
+/* =========================================
+   FORM CARD
+========================================= */
+
+.booking-form {
+  background: #ffffff;
+  padding: 40px;
+  border-radius: 18px;
+  box-shadow: 0 12px 40px rgba(16, 43, 70, 0.08);
+  border: 1px solid #e7eef3;
+}
+
+.booking-form h3 {
+  color: #102b46;
+  font-size: 19px;
+  margin-bottom: 25px;
+}
+
+.booking-form hr {
+  border: none;
+  border-top: 1px solid #e8eef3;
+  margin: 35px 0;
+}
+
+
+/* =========================================
+   FORM FIELDS
+========================================= */
+
+.booking-field {
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 22px;
+  flex: 1;
+  min-width: 0;
+}
+
+.booking-field label {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  color: #263e57;
+  font-size: 13px;
+  font-weight: 700;
+  margin-bottom: 9px;
+}
+
+.booking-field input,
+.booking-field select,
+.booking-field textarea {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 14px 15px;
+  border: 1px solid #dce5ed;
+  border-radius: 8px;
+  background: #fbfdff;
+  color: #263e57;
+  font-size: 14px;
+  font-family: inherit;
+  outline: none;
+  transition: 0.25s ease;
+}
+
+.booking-field input:focus,
+.booking-field select:focus,
+.booking-field textarea:focus {
+  border-color: #16a99a;
+  background: #ffffff;
+  box-shadow: 0 0 0 3px rgba(22, 169, 154, 0.12);
+}
+
+.booking-field textarea {
+  resize: vertical;
+  min-height: 110px;
+}
+
+.booking-field input::placeholder,
+.booking-field textarea::placeholder {
+  color: #9aa9b8;
+}
+
+
+/* =========================================
+   TWO-COLUMN FORM LAYOUT
+========================================= */
+
+.booking-grid {
+  display: flex;
+  gap: 20px;
+}
+
+.booking-grid .booking-field {
+  flex: 1;
+}
+
+
+/* =========================================
+   PRIVACY NOTICE
+========================================= */
+
+.booking-privacy {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  background: #edf8f7;
+  padding: 17px;
+  border-radius: 10px;
+  margin: 15px 0 25px;
+  color: #147f77;
+}
+
+.booking-privacy svg {
+  flex-shrink: 0;
+}
+
+.booking-privacy p {
+  font-size: 12px;
+  line-height: 1.7;
+  margin: 0;
+}
+
+
+/* =========================================
+   SUBMIT BUTTON
+========================================= */
+
+.booking-button {
+  width: 100%;
+  border: none;
+  border-radius: 8px;
+  padding: 16px 20px;
+  background: #13a99a;
+  color: white;
+  font-size: 15px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: 0.3s ease;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+}
+
+.booking-button:hover:not(:disabled) {
+  background: #102b46;
+  transform: translateY(-2px);
+  box-shadow: 0 8px 20px rgba(16, 43, 70, 0.15);
+}
+
+.booking-button:disabled {
+  opacity: 0.7;
+  cursor: not-allowed;
+  transform: none;
+  box-shadow: none;
+}
+
+
+/* =========================================
+   LOADING SPINNER
+========================================= */
+
+.booking-spinner {
+  animation: booking-spin 1s linear infinite;
+}
+
+@keyframes booking-spin {
+
+  from {
+    transform: rotate(0deg);
+  }
+
+  to {
+    transform: rotate(360deg);
+  }
+
+}
+
+
+/* =========================================
+   ERROR MESSAGE
+========================================= */
+
+.booking-error {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  padding: 14px;
+  margin: 15px 0;
+  border-radius: 8px;
+  background: #fff0f0;
+  color: #b42318;
+  border: 1px solid #f5c2c0;
+}
+
+.booking-error svg {
+  flex-shrink: 0;
+  margin-top: 1px;
+}
+
+.booking-error p {
+  margin: 0;
+  font-size: 14px;
+  line-height: 1.6;
+}
+
+
+/* =========================================
+   DISCLAIMER
+========================================= */
+
+.booking-disclaimer {
+  text-align: center;
+  font-size: 12px;
+  color: #8493a3;
+  margin-top: 18px;
+  line-height: 1.6;
+}
+
+
+/* =========================================
+   SUCCESS PAGE
+========================================= */
+
+.booking-success {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  padding: 30px;
+  background: #f4f8fb;
+}
+
+.booking-success svg {
+  color: #13a99a;
+  margin-bottom: 20px;
+}
+
+.booking-success h1 {
+  color: #102b46;
+  font-size: 32px;
+}
+
+.booking-success p {
+  max-width: 480px;
+  color: #64748b;
+  line-height: 1.8;
+  margin: 15px 0 25px;
+}
+
+
+/* =========================================
+   APPOINTMENT REFERENCE
+========================================= */
+
+.appointment-reference {
+  margin: 25px 0;
+  padding: 20px;
+  background: #f0fafa;
+  border: 1px solid #cce9e9;
+  border-radius: 10px;
+  min-width: 250px;
+}
+
+.appointment-reference strong {
+  display: block;
+  font-size: 14px;
+  color: #263e57;
+}
+
+.appointment-reference h2 {
+  margin: 10px 0;
+  color: #087f8c;
+  font-size: 28px;
+}
+
+.appointment-reference span {
+  font-size: 14px;
+  color: #555;
+}
+
+
+/* =========================================
+   RESPONSIVE DESIGN
+========================================= */
+
+@media (max-width: 650px) {
+
+  .booking-container {
+    margin: 35px auto;
+    padding: 0 15px 40px;
+  }
+
+  .booking-heading h2 {
+    font-size: 28px;
+  }
+
+  .booking-form {
+    padding: 25px 18px;
+  }
+
+  .booking-grid {
+    flex-direction: column;
+    gap: 0;
+  }
+
+  .booking-header {
+    padding: 25px 15px;
+  }
+
+  .booking-success h1 {
+    font-size: 25px;
+  }
+
+  .appointment-reference {
+    width: 100%;
+    box-sizing: border-box;
+  }
+
+}
