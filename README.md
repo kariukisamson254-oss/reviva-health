@@ -24,7 +24,21 @@ The current prototype focuses on:
 - Protected administrative API access.
 
 The long-term vision is to develop the platform into a configurable rehabilitation management system capable of supporting multiple healthcare facilities.
+## 2. Screenshots
 
+Explore the current Reviva Health prototype.
+
+### Homepage
+![Reviva Health Homepage](screenshots/homepage.png)
+
+### About Reviva
+![About Reviva](screenshots/about.png)
+
+### Rehabilitation Services
+![Rehabilitation Services](screenshots/services.png)
+
+### Appointment Booking
+![Appointment Booking](screenshots/appointment-booking.png)
 ## 2. Project Objectives
 
 The project is being developed to:
